@@ -13,6 +13,8 @@ He was a visiting scholar at the Courant Institute of Mathematical Sciences (CIM
 His research interests include financial statistics and risk management, artificial intelligence and its applications, causal inference, and computational and theoretical neuroscience. He is a 2016 Shanghai “Sailing Scholar”, a Senior Member of the China Computer Federation (CCF), and an AC Member of CCF YOCSEF Shanghai. He serves as a reviewer for journals including Computational Economics and Economic Modelling.
 
 ## Recent News
+* 11/11/2026, 程宏副教授作为团队负责人的《AI赋能高校毕业论文质量检测与人才培养精准治理的创新实践》获中国教育技术协会“AI+教育”创新应用技能大赛二等奖
+  
 * 28/10/2026, 程宏副教授在《上海证券报》发表[《金融可信数据空间建设 要从“安全流通”走向“价值创造”》](https://www.cnstock.com/commonDetail/816261?timestap=1793181727234)文章
 
 * 12/10/2026, 程宏副教授在《澎湃》全球智库发表[《上海如何把金融市场规模优势转化为全球资源配置能力》](https://m.thepaper.cn/newsDetail_forward_34225781)文章
