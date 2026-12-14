@@ -15,7 +15,7 @@ His research interests include financial statistics and risk management, artific
 ## Recent News
 * 12/12/2026, 程宏当选上海市浦东新区青年科技人才联谊会第一届理事
 
-* 30/11/2026, 程宏副教授申报的《金融数据挖掘与机器学习》课程立项2026年度上海高校市级重点课程建设（急需紧缺人才领域课程）
+* 30/11/2026, 程宏副教授申报的[《金融数据挖掘与机器学习》课程立项2026年度上海高校市级重点课程建设（急需紧缺人才领域课程）](https://mp.weixin.qq.com/s/bw7IS9mSa3WZZvrKmmKhEw?scene=1&click_id=650892378)
 
 * 11/11/2026, 程宏副教授作为团队负责人的《AI赋能高校毕业论文质量检测与人才培养精准治理的创新实践》获中国教育技术协会“AI+教育”创新应用技能大赛二等奖
   
