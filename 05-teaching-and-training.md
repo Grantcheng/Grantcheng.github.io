@@ -91,6 +91,9 @@ permalink: /teaching-and-training/
   </tbody>
 </table>
 
+## 课程建设
+* **程宏** *立项《金融数据挖掘与机器学习》上海市高校重点课程  2026年
+  
 ## Teaching Publication
 * **Hong Cheng, Lan Guo.** *“On the Cultivation Mode of Innovation Capability for Undergraduates in the Application-Oriented University Based on the College Scientific & Technological Competition and International Exchange & Cooperation”*, Journal of Chuangxin Chunagye Lilun Yanjiu Yu Shijian. 2020; (程宏、郭岚. “基于学科竞赛与国际交流合作的应用型本科专业大学生科技创新教育研究”, 《创新创业理论研究与实践》. 2020)
 
