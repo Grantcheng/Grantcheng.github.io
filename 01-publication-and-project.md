@@ -33,6 +33,8 @@ Mathematics, Vol. 34:189-200 June. 2015 (EI)
 * **程宏 著**， “[统计因果推断模型理论与应用--基于大脑网络及金融市场研究](https://item.jd.com/12983536.html)”，经济科学出版社，2020年7月，ISBN：978-7-5141-6222-6
 
 ### Decision-Making Consultation(决策咨询)
+* **程宏** [《上海国际金融中心建设为何突出“双中心”？》](https://www.shobserver.cn/staticsg/res/html/web/newsDetail.html?id=1230974),《上观新闻 思想汇》,2026年12月16日
+  
 * **程宏** [《金融可信数据空间建设 要从“安全流通”走向“价值创造”》](https://www.cnstock.com/commonDetail/816261?timestap=1793181727234),《上海证券报》,2026年10月28日
 
 * **程宏** [《上海如何把金融市场规模优势转化为全球资源配置能力》](https://m.thepaper.cn/newsDetail_forward_34225781)，《澎湃》全球智库，2026年10月12日
