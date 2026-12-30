@@ -13,7 +13,7 @@ He was a visiting scholar at the Courant Institute of Mathematical Sciences (CIM
 His research interests include financial statistics and risk management, artificial intelligence and its applications, causal inference, and computational and theoretical neuroscience. He is a 2016 Shanghai “Sailing Scholar”, a Senior Member of the China Computer Federation (CCF), and an AC Member of CCF YOCSEF Shanghai. He serves as a reviewer for journals including Computational Economics and Economic Modelling.
 
 ## Recent News
-* 16/12/2026, 程宏副教授在上观新闻思想汇发表[《上海国际金融中心建设为何突出“双中心”？》](https://www.shobserver.cn/staticsg/res/html/web/newsDetail.html?id=1230974)文章
+* 16/12/2026, 程宏副教授在上观新闻思想汇发表[《上海国际金融中心建设为何突出“双中心”？》](https://www.shobserver.cn/staticsg/res/html/web/newsDetail.html?id=1230974)文章，并于12月29日 解放日报思想周刊中刊载[《上海国际金融中心建设为何突出“双中心”？》]（https://www.shobserver.cn/journal/getMobileArticle.htm?id=554092）
 
 * 12/12/2026, 程宏当选上海市浦东新区青年科技人才联谊会第一届理事
 
