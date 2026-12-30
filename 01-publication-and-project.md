@@ -24,7 +24,7 @@ permalink: /publication-and-project/
 * **[JOQE’18] Hong Cheng, Wenjie Pan.** *"A Study on the Relativity of Stock Market Based on Copula 's Granger Causality Test in Quantiles"*, The Journal of Quantitative Economics, 2018, 9(02): 78-101. (CSSCI) (**程宏**, 潘文捷. “[基于Copula分位数格兰杰因果检验的股票市场相依性研究](https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CCJD&dbname=CCJDLAST2&filename=JDSJ201802008&v=4fQGcHpfghPQuEBAva4adHbiO2J7%25mmd2BrYSoiZc6%25mmd2Fey7MO2GmDVKmYb9QVS72liaDr4)”，《数量经济研究》, 2018, 9(02): 78-101) (CSSCI)
 
 * **[IJPAM’15] Hong Cheng, Lan Guo.** *"[Local Largest Lyapunov Exponent is critical to threshold voltage and refractory period](https://ijpam.uniud.it/online_issue/201534/19-ChengGuo.pdf)"*. Italian Journal of Pure and Applied
-Mathematics, Vol. 34:189-200 June. 2015 (EI)
+Mathematics, Vol. 34:189-200 June 2015 (EI)
 
 * **[JCST’14] Hong Cheng, Lin Chen.** *"[A Holistic Approach for Efficient Contour Detection](https://link.springer.com/article/10.1007%2Fs11390-014-1488-8)"*, Journal of Computer Science and Technology, 29 (6): 1038-1047 Nov.
 2014 (SCI)
@@ -33,7 +33,7 @@ Mathematics, Vol. 34:189-200 June. 2015 (EI)
 * **程宏 著**， “[统计因果推断模型理论与应用--基于大脑网络及金融市场研究](https://item.jd.com/12983536.html)”，经济科学出版社，2020年7月，ISBN：978-7-5141-6222-6
 
 ### Decision-Making Consultation(决策咨询)
-* **程宏** [《上海国际金融中心建设为何突出“双中心”？》](https://www.shobserver.cn/staticsg/res/html/web/newsDetail.html?id=1230974),《上观新闻 思想汇》,2026年12月16日，并转载至解放日报思想周刊（2026年12月29日）理论文章(https://www.shobserver.cn/journal/getMobileArticle.htm?id=554092)
+* **程宏** [《上海国际金融中心建设为何突出“双中心”？》](https://www.shobserver.cn/staticsg/res/html/web/newsDetail.html?id=1230974),《上观新闻 思想汇》,2026年12月16日，并转载至解放日报思想周刊（2026年12月29日）理论文章 [《上海国际金融中心建设为何突出“双中心”？》](https://www.shobserver.cn/journal/getMobileArticle.htm?id=554092)
   
 * **程宏** [《金融可信数据空间建设 要从“安全流通”走向“价值创造”》](https://www.cnstock.com/commonDetail/816261?timestap=1793181727234),《上海证券报》,2026年10月28日
 
